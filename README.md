@@ -1,3 +1,7 @@
+
+This was an attempt to run solid works on Linux, it did not work for me, if anyone can please tell me. I will keep this repo for archival purposes.
+
+
 Fixes a problem where https://codeberg.org/cryinkfly/SolidWorks-on-Linux wouldn't have LM 22 support. 
 
 WARNING
